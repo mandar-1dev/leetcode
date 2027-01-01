@@ -10,7 +10,7 @@ public:
                 currentWeight = weight;
             } else {
                 currentWeight += weight;
-            }
+            } 
         }
 
         return daysUsed <= days;
