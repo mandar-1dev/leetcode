@@ -6,7 +6,7 @@ private:
 public:
     CustomStack(int maxSize) {
         this->maxSize = maxSize;
-    }
+    } 
 
     void push(int x) {
         if (st.size() < maxSize) {
